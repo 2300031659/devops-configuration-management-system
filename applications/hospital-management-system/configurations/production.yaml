@@ -1,0 +1,16 @@
+environment:
+  name: Production
+  status: Pending
+  host: localhost
+  port: 8083
+application:
+  name: Hospital Management System
+  debug: false
+  log_level: WARNING
+database:
+  host: localhost
+  port: 5432
+  name: hospital_management_system_production
+deployment:
+  enabled: false
+  replicas: 3
