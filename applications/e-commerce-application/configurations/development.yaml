@@ -4,13 +4,13 @@ environment:
   host: localhost
   port: 8081
 application:
-  name: E-Commerce Application
+  name: DevOps Configuration Manager
   debug: true
   log_level: INFO
 database:
   host: localhost
   port: 5432
-  name: e_commerce_application_development
+  name: devops_development
 deployment:
   enabled: true
   replicas: 1
