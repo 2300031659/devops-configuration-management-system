@@ -1,0 +1,16 @@
+environment:
+  name: Production
+  status: Pending
+  host: localhost
+  port: 8083
+application:
+  name: mini-ecommerce-devops
+  debug: false
+  log_level: WARNING
+database:
+  host: localhost
+  port: 5432
+  name: mini_ecommerce_devops_production
+deployment:
+  enabled: false
+  replicas: 3
