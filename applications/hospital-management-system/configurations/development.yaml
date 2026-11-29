@@ -1,0 +1,16 @@
+environment:
+  name: Development
+  status: Active
+  host: localhost
+  port: 8081
+application:
+  name: Hospital Management System
+  debug: true
+  log_level: INFO
+database:
+  host: localhost
+  port: 5432
+  name: hospital_management_system_development
+deployment:
+  enabled: true
+  replicas: 1
