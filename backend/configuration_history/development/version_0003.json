@@ -1,0 +1,27 @@
+{
+  "version": 3,
+  "created_at": "2026-11-29T09:05:36.361596+00:00",
+  "note": "Rollback to Version 1",
+  "config": {
+    "environment": {
+      "name": "Development",
+      "status": "Active",
+      "host": "localhost",
+      "port": 8081
+    },
+    "application": {
+      "name": "DevOps Configuration Manager",
+      "debug": true,
+      "log_level": "INFO"
+    },
+    "database": {
+      "host": "localhost",
+      "port": 5432,
+      "name": "devops_development"
+    },
+    "deployment": {
+      "enabled": true,
+      "replicas": 1
+    }
+  }
+}

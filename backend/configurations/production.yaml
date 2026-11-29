@@ -1,0 +1,20 @@
+
+environment:
+  name: Production
+  status: Pending
+  host: localhost
+  port: 8083
+
+application:
+  name: DevOps Configuration Manager
+  debug: false
+  log_level: WARNING
+
+database:
+  host: localhost
+  port: 5432
+  name: devops_production
+
+deployment:
+  enabled: false
+  replicas: 3

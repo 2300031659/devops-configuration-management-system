@@ -1,0 +1,20 @@
+
+environment:
+  name: Testing
+  status: Active
+  host: localhost
+  port: 8082
+
+application:
+  name: DevOps Configuration Manager
+  debug: true
+  log_level: INFO
+
+database:
+  host: localhost
+  port: 5432
+  name: devops_testing
+
+deployment:
+  enabled: true
+  replicas: 2
