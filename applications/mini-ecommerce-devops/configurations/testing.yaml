@@ -1,0 +1,16 @@
+environment:
+  name: Testing
+  status: Active
+  host: localhost
+  port: 8082
+application:
+  name: mini-ecommerce-devops
+  debug: true
+  log_level: INFO
+database:
+  host: localhost
+  port: 5432
+  name: mini_ecommerce_devops_testing
+deployment:
+  enabled: true
+  replicas: 2
