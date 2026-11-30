@@ -6,7 +6,7 @@ environment:
 application:
   name: E-Commerce Application
   debug: true
-  log_level: INFO
+  log_level: DEBUG
 database:
   host: localhost
   port: 5432
